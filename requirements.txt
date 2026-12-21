@@ -1,0 +1,8 @@
+beautifulsoup4
+playwright
+SPARQLWrapper
+extruct
+rdflib
+pyvis
+pillow
+certifi
