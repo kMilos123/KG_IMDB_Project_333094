@@ -1,0 +1,80 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q184903> a schema:Person ;
+    schema:name "David Fincher" .
+
+<http://www.wikidata.org/entity/Q219124> a schema:Person ;
+    schema:name "Guillermo del Toro" .
+
+<http://www.wikidata.org/entity/Q55400> a schema:Person ;
+    schema:name "Hayao Miyazaki" .
+
+<http://www.wikidata.org/entity/Q8877> a schema:Person ;
+    schema:name "Steven Spielberg" .
+
+<https://www.imdb.com/title/tt0266697/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$30,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.84" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$180,906,076" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "131" ;
+            schema:ratingValue "3.96" ] ;
+    schema:award "International Cinephile Society Award for Best Actress",
+        "MTV Movie Award for Best Villain" ;
+    schema:datePublished "2003-10-10" ;
+    schema:description "After waking from a four-year coma, a former assassin wreaks vengeance on the team of assassins who betrayed her." ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:genre "Action",
+        "Crime",
+        "Thriller" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BZmMyYzJlZmYtY2I3NC00NjAyLTkyZWItZjdjZDI1YTYyYTEwXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0097576/>,
+        <https://www.imdb.com/title/tt0119698/>,
+        <https://www.imdb.com/title/tt0137523/>,
+        <https://www.imdb.com/title/tt0378194/>,
+        <https://www.imdb.com/title/tt0411477/> ;
+    schema:keywords "martial arts",
+        "revenge" ;
+    schema:name "Kill Bill: Vol. 1" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q165325>,
+        <https://en.wikipedia.org/wiki/Kill_Bill:_Volume_1> ;
+    schema:url <https://www.imdb.com/title/tt0266697/> .
+
+<https://www.imdb.com/title/tt0097576/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q8877> ;
+    schema:name "Indiana Jones and the Last Crusade (1989)" ;
+    schema:url <https://www.imdb.com/title/tt0097576/> .
+
+<https://www.imdb.com/title/tt0119698/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q55400> ;
+    schema:name "Princess Mononoke (Mononoke-hime) (1997)" ;
+    schema:url <https://www.imdb.com/title/tt0119698/> .
+
+<https://www.imdb.com/title/tt0137523/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q184903> ;
+    schema:name "Fight Club (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0137523/> .
+
+<https://www.imdb.com/title/tt0378194/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:name "Kill Bill: Vol. 2 (2004)" ;
+    schema:url <https://www.imdb.com/title/tt0378194/> .
+
+<https://www.imdb.com/title/tt0411477/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q219124> ;
+    schema:name "Hellboy II: The Golden Army (2008)" ;
+    schema:url <https://www.imdb.com/title/tt0411477/> .
+
+<http://www.wikidata.org/entity/Q3772> a schema:Person ;
+    schema:name "Quentin Tarantino" ;
+    schema:url <http://www.wikidata.org/entity/Q3772> .
+

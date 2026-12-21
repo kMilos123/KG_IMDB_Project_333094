@@ -1,0 +1,106 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q184903> a schema:Person ;
+    schema:name "David Fincher" .
+
+<http://www.wikidata.org/entity/Q220751> a schema:Person ;
+    schema:name "Bryan Singer" .
+
+<http://www.wikidata.org/entity/Q48987> a schema:Person ;
+    schema:name "Jonathan Demme" .
+
+<http://www.wikidata.org/entity/Q56094> a schema:Person ;
+    schema:name "Francis Ford Coppola" .
+
+<https://www.imdb.com/title/tt0110912/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$107,928,762" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$8,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.95" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "307" ;
+            schema:ratingValue "4.2" ] ;
+    schema:award "Academy Award for Best Writing, Original Screenplay",
+        "BAFTA Award for Best Actor in a Supporting Role",
+        "BAFTA Award for Best Original Screenplay",
+        "Dallas-Fort Worth Film Critics Association Award for Best Film",
+        "David di Donatello for Best Foreign Actor",
+        "Golden Globe Award for Best Screenplay",
+        "Independent Spirit Award for Best Director",
+        "Independent Spirit Award for Best Male Lead",
+        "Independent Spirit Award for Best Screenplay",
+        "London Film Critics Circle Award for Actor of the Year",
+        "Los Angeles Film Critics Association Award for Best Actor",
+        "Los Angeles Film Critics Association Award for Best Director",
+        "Los Angeles Film Critics Association Award for Best Film",
+        "MTV Movie Award for Best Dance Sequence",
+        "MTV Movie Award for Best Movie",
+        "National Board of Review Award for Best Director",
+        "National Board of Review Award for Best Film",
+        "National Board of Review: Top Ten Films",
+        "National Society of Film Critics Award for Best Director",
+        "National Society of Film Critics Award for Best Film",
+        "National Society of Film Critics Award for Best Screenplay",
+        "New York Film Critics Circle Award for Best Director",
+        "Palme d'Or" ;
+    schema:datePublished "1994-10-14" ;
+    schema:description "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption." ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:genre "Crime",
+        "Drama" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0068646/>,
+        <https://www.imdb.com/title/tt0102926/>,
+        <https://www.imdb.com/title/tt0105236/>,
+        <https://www.imdb.com/title/tt0114814/>,
+        <https://www.imdb.com/title/tt0137523/> ;
+    schema:keywords "cult film",
+        "drugs",
+        "good dialogue",
+        "great soundtrack",
+        "hit men",
+        "non-linear",
+        "quentin tarantino",
+        "tarantino" ;
+    schema:name "Pulp Fiction" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q104123>,
+        <https://en.wikipedia.org/wiki/Pulp_Fiction> ;
+    schema:url <https://www.imdb.com/title/tt0110912/> .
+
+<https://www.imdb.com/title/tt0068646/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q56094> ;
+    schema:name "Godfather, The (1972)" ;
+    schema:url <https://www.imdb.com/title/tt0068646/> .
+
+<https://www.imdb.com/title/tt0102926/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q48987> ;
+    schema:name "Silence of the Lambs, The (1991)" ;
+    schema:url <https://www.imdb.com/title/tt0102926/> .
+
+<https://www.imdb.com/title/tt0105236/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:name "Reservoir Dogs (1992)" ;
+    schema:url <https://www.imdb.com/title/tt0105236/> .
+
+<https://www.imdb.com/title/tt0114814/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q220751> ;
+    schema:name "Usual Suspects, The (1995)" ;
+    schema:url <https://www.imdb.com/title/tt0114814/> .
+
+<https://www.imdb.com/title/tt0137523/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q184903> ;
+    schema:name "Fight Club (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0137523/> .
+
+<http://www.wikidata.org/entity/Q3772> a schema:Person ;
+    schema:name "Quentin Tarantino" ;
+    schema:url <http://www.wikidata.org/entity/Q3772> .
+

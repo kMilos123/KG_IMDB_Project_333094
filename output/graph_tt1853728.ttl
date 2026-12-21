@@ -1,0 +1,86 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q47100> a schema:Person ;
+    schema:name "Ben Stiller" .
+
+<http://www.wikidata.org/entity/Q558806> a schema:Person ;
+    schema:name "Scott Derrickson" .
+
+<http://www.wikidata.org/entity/Q717015> a schema:Person ;
+    schema:name "James Gunn" .
+
+<https://www.imdb.com/title/tt1853728/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$100,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.9" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$426,074,373" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "71" ;
+            schema:ratingValue "3.94" ] ;
+    schema:award "Academy Award for Best Supporting Actor",
+        "Academy Award for Best Writing, Original Screenplay",
+        "National Board of Review: Top Ten Films" ;
+    schema:datePublished "2012-12-25" ;
+    schema:description "With the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi." ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:genre "Drama",
+        "Western" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0359950/>,
+        <https://www.imdb.com/title/tt0468569/>,
+        <https://www.imdb.com/title/tt1211837/>,
+        <https://www.imdb.com/title/tt1345836/>,
+        <https://www.imdb.com/title/tt2015381/> ;
+    schema:keywords "action",
+        "christoph waltz",
+        "funny",
+        "good soundtrack",
+        "great performances",
+        "humour",
+        "leonardo dicaprio",
+        "soundtrack" ;
+    schema:name "Django Unchained" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q571032>,
+        <https://en.wikipedia.org/wiki/Django_Unchained> ;
+    schema:url <https://www.imdb.com/title/tt1853728/> .
+
+<http://www.wikidata.org/entity/Q25191> a schema:Person ;
+    schema:name "Christopher Nolan" .
+
+<http://www.wikidata.org/entity/Q3772> a schema:Person ;
+    schema:name "Quentin Tarantino" ;
+    schema:url <http://www.wikidata.org/entity/Q3772> .
+
+<https://www.imdb.com/title/tt0359950/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q47100> ;
+    schema:name "Secret Life of Walter Mitty, The (2013)" ;
+    schema:url <https://www.imdb.com/title/tt0359950/> .
+
+<https://www.imdb.com/title/tt0468569/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25191> ;
+    schema:name "Dark Knight, The (2008)" ;
+    schema:url <https://www.imdb.com/title/tt0468569/> .
+
+<https://www.imdb.com/title/tt1211837/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q558806> ;
+    schema:name "Doctor Strange (2016)" ;
+    schema:url <https://www.imdb.com/title/tt1211837/> .
+
+<https://www.imdb.com/title/tt1345836/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25191> ;
+    schema:name "Dark Knight Rises, The (2012)" ;
+    schema:url <https://www.imdb.com/title/tt1345836/> .
+
+<https://www.imdb.com/title/tt2015381/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q717015> ;
+    schema:name "Guardians of the Galaxy (2014)" ;
+    schema:url <https://www.imdb.com/title/tt2015381/> .
+

@@ -1,0 +1,388 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q13595311> a schema:Person ;
+    schema:name "Joel Coen" .
+
+<http://www.wikidata.org/entity/Q13595531> a schema:Person ;
+    schema:name "Ethan Coen" .
+
+<http://www.wikidata.org/entity/Q184903> a schema:Person ;
+    schema:name "David Fincher" .
+
+<http://www.wikidata.org/entity/Q219124> a schema:Person ;
+    schema:name "Guillermo del Toro" .
+
+<http://www.wikidata.org/entity/Q220751> a schema:Person ;
+    schema:name "Bryan Singer" .
+
+<http://www.wikidata.org/entity/Q28028> a schema:Person ;
+    schema:name "Alfonso Cuarón" .
+
+<http://www.wikidata.org/entity/Q380920> a schema:Person ;
+    schema:name "Lee Unkrich" .
+
+<http://www.wikidata.org/entity/Q43203> a schema:Person ;
+    schema:name "Clint Eastwood" .
+
+<http://www.wikidata.org/entity/Q47100> a schema:Person ;
+    schema:name "Ben Stiller" .
+
+<http://www.wikidata.org/entity/Q48987> a schema:Person ;
+    schema:name "Jonathan Demme" .
+
+<http://www.wikidata.org/entity/Q55400> a schema:Person ;
+    schema:name "Hayao Miyazaki" .
+
+<http://www.wikidata.org/entity/Q558806> a schema:Person ;
+    schema:name "Scott Derrickson" .
+
+<http://www.wikidata.org/entity/Q717015> a schema:Person ;
+    schema:name "James Gunn" .
+
+<http://www.wikidata.org/entity/Q8877> a schema:Person ;
+    schema:name "Steven Spielberg" .
+
+<https://www.imdb.com/title/tt0110912/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$107,928,762" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.95" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$8,000,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "307" ;
+            schema:ratingValue "4.2" ] ;
+    schema:award "Academy Award for Best Writing, Original Screenplay",
+        "BAFTA Award for Best Actor in a Supporting Role",
+        "BAFTA Award for Best Original Screenplay",
+        "Dallas-Fort Worth Film Critics Association Award for Best Film",
+        "David di Donatello for Best Foreign Actor",
+        "Golden Globe Award for Best Screenplay",
+        "Independent Spirit Award for Best Director",
+        "Independent Spirit Award for Best Male Lead",
+        "Independent Spirit Award for Best Screenplay",
+        "London Film Critics Circle Award for Actor of the Year",
+        "Los Angeles Film Critics Association Award for Best Actor",
+        "Los Angeles Film Critics Association Award for Best Director",
+        "Los Angeles Film Critics Association Award for Best Film",
+        "MTV Movie Award for Best Dance Sequence",
+        "MTV Movie Award for Best Movie",
+        "National Board of Review Award for Best Director",
+        "National Board of Review Award for Best Film",
+        "National Board of Review: Top Ten Films",
+        "National Society of Film Critics Award for Best Director",
+        "National Society of Film Critics Award for Best Film",
+        "National Society of Film Critics Award for Best Screenplay",
+        "New York Film Critics Circle Award for Best Director",
+        "Palme d'Or" ;
+    schema:datePublished "1994-10-14" ;
+    schema:description "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption." ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:genre "Crime",
+        "Drama" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0068646/>,
+        <https://www.imdb.com/title/tt0102926/>,
+        <https://www.imdb.com/title/tt0105236/>,
+        <https://www.imdb.com/title/tt0114814/>,
+        <https://www.imdb.com/title/tt0137523/> ;
+    schema:keywords "cult film",
+        "drugs",
+        "good dialogue",
+        "great soundtrack",
+        "hit men",
+        "non-linear",
+        "quentin tarantino",
+        "tarantino" ;
+    schema:name "Pulp Fiction" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q104123>,
+        <https://en.wikipedia.org/wiki/Pulp_Fiction> ;
+    schema:url <https://www.imdb.com/title/tt0110912/> .
+
+<https://www.imdb.com/title/tt0266697/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.84" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$30,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$180,906,076" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "131" ;
+            schema:ratingValue "3.96" ] ;
+    schema:award "International Cinephile Society Award for Best Actress",
+        "MTV Movie Award for Best Villain" ;
+    schema:datePublished "2003-10-10" ;
+    schema:description "After waking from a four-year coma, a former assassin wreaks vengeance on the team of assassins who betrayed her." ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:genre "Action",
+        "Crime",
+        "Thriller" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BZmMyYzJlZmYtY2I3NC00NjAyLTkyZWItZjdjZDI1YTYyYTEwXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0097576/>,
+        <https://www.imdb.com/title/tt0119698/>,
+        <https://www.imdb.com/title/tt0137523/>,
+        <https://www.imdb.com/title/tt0378194/>,
+        <https://www.imdb.com/title/tt0411477/> ;
+    schema:keywords "martial arts",
+        "revenge" ;
+    schema:name "Kill Bill: Vol. 1" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q165325>,
+        <https://en.wikipedia.org/wiki/Kill_Bill:_Volume_1> ;
+    schema:url <https://www.imdb.com/title/tt0266697/> .
+
+<https://www.imdb.com/title/tt0361748/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.81" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$70,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$120,540,719" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "88" ;
+            schema:ratingValue "4.14" ] ;
+    schema:award "Academy Award for Best Supporting Actor",
+        "National Board of Review: Top Ten Films",
+        "Washington D.C. Area Film Critics Association Award for Best Supporting Actor" ;
+    schema:datePublished "2009-08-21" ;
+    schema:description "In Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same." ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:genre "Drama",
+        "War" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BODZhMWJlNjYtNDExNC00MTIzLTllM2ItOGQ2NGVjNDQ3MzkzXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0407887/>,
+        <https://www.imdb.com/title/tt0435761/>,
+        <https://www.imdb.com/title/tt0477348/>,
+        <https://www.imdb.com/title/tt1205489/>,
+        <https://www.imdb.com/title/tt1454468/> ;
+    schema:keywords "black comedy",
+        "brad pitt",
+        "christoph waltz",
+        "quentin tarantino",
+        "satire" ;
+    schema:name "Inglourious Basterds" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q153723>,
+        <https://en.wikipedia.org/wiki/Inglourious_Basterds> ;
+    schema:url <https://www.imdb.com/title/tt0361748/> .
+
+<https://www.imdb.com/title/tt1853728/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$426,074,373" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.9" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$100,000,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "71" ;
+            schema:ratingValue "3.94" ] ;
+    schema:award "Academy Award for Best Supporting Actor",
+        "Academy Award for Best Writing, Original Screenplay",
+        "National Board of Review: Top Ten Films" ;
+    schema:datePublished "2012-12-25" ;
+    schema:description "With the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi." ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:genre "Drama",
+        "Western" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0359950/>,
+        <https://www.imdb.com/title/tt0468569/>,
+        <https://www.imdb.com/title/tt1211837/>,
+        <https://www.imdb.com/title/tt1345836/>,
+        <https://www.imdb.com/title/tt2015381/> ;
+    schema:keywords "action",
+        "christoph waltz",
+        "funny",
+        "good soundtrack",
+        "great performances",
+        "humour",
+        "leonardo dicaprio",
+        "soundtrack" ;
+    schema:name "Django Unchained" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q571032>,
+        <https://en.wikipedia.org/wiki/Django_Unchained> ;
+    schema:url <https://www.imdb.com/title/tt1853728/> .
+
+<http://www.wikidata.org/entity/Q25191> a schema:Person ;
+    schema:name "Christopher Nolan" .
+
+<http://www.wikidata.org/entity/Q41148> a schema:Person ;
+    schema:name "Martin Scorsese" .
+
+<https://www.imdb.com/title/tt0071562/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q56094> ;
+    schema:name "Godfather: Part II, The (1974)" ;
+    schema:url <https://www.imdb.com/title/tt0071562/> .
+
+<https://www.imdb.com/title/tt0078788/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q56094> ;
+    schema:name "Apocalypse Now (1979)" ;
+    schema:url <https://www.imdb.com/title/tt0078788/> .
+
+<https://www.imdb.com/title/tt0097576/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q8877> ;
+    schema:name "Indiana Jones and the Last Crusade (1989)" ;
+    schema:url <https://www.imdb.com/title/tt0097576/> .
+
+<https://www.imdb.com/title/tt0099685/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q41148> ;
+    schema:name "Goodfellas (1990)" ;
+    schema:url <https://www.imdb.com/title/tt0099685/> .
+
+<https://www.imdb.com/title/tt0102926/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q48987> ;
+    schema:name "Silence of the Lambs, The (1991)" ;
+    schema:url <https://www.imdb.com/title/tt0102926/> .
+
+<https://www.imdb.com/title/tt0105236/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.79" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$2,832,029" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$1,200,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "131" ;
+            schema:ratingValue "4.2" ] ;
+    schema:datePublished "1992-09-02" ;
+    schema:description "When a simple jewelry heist goes horribly wrong, the surviving criminals begin to suspect that one of them is a police informant." ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:genre "Crime",
+        "Drama",
+        "Thriller" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BMmMzYjg4NDctYWY0Mi00OGViLWIzMTMtYWNlZGY5ZDJmYjk3XkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0068646/>,
+        <https://www.imdb.com/title/tt0071562/>,
+        <https://www.imdb.com/title/tt0078788/>,
+        <https://www.imdb.com/title/tt0099685/>,
+        <https://www.imdb.com/title/tt0137523/> ;
+    schema:keywords "ensemble cast",
+        "heist",
+        "humorous",
+        "neo-noir",
+        "nonlinear",
+        "quentin tarantino",
+        "stylized",
+        "violence" ;
+    schema:name "Reservoir Dogs",
+        "Reservoir Dogs (1992)" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q72962>,
+        <https://en.wikipedia.org/wiki/Reservoir_Dogs> ;
+    schema:url <https://www.imdb.com/title/tt0105236/> .
+
+<https://www.imdb.com/title/tt0114814/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q220751> ;
+    schema:name "Usual Suspects, The (1995)" ;
+    schema:url <https://www.imdb.com/title/tt0114814/> .
+
+<https://www.imdb.com/title/tt0119698/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q55400> ;
+    schema:name "Princess Mononoke (Mononoke-hime) (1997)" ;
+    schema:url <https://www.imdb.com/title/tt0119698/> .
+
+<https://www.imdb.com/title/tt0359950/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q47100> ;
+    schema:name "Secret Life of Walter Mitty, The (2013)" ;
+    schema:url <https://www.imdb.com/title/tt0359950/> .
+
+<https://www.imdb.com/title/tt0378194/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:name "Kill Bill: Vol. 2 (2004)" ;
+    schema:url <https://www.imdb.com/title/tt0378194/> .
+
+<https://www.imdb.com/title/tt0407887/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q41148> ;
+    schema:name "Departed, The (2006)" ;
+    schema:url <https://www.imdb.com/title/tt0407887/> .
+
+<https://www.imdb.com/title/tt0411477/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q219124> ;
+    schema:name "Hellboy II: The Golden Army (2008)" ;
+    schema:url <https://www.imdb.com/title/tt0411477/> .
+
+<https://www.imdb.com/title/tt0435761/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q380920> ;
+    schema:name "Toy Story 3 (2010)" ;
+    schema:url <https://www.imdb.com/title/tt0435761/> .
+
+<https://www.imdb.com/title/tt0468569/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25191> ;
+    schema:name "Dark Knight, The (2008)" ;
+    schema:url <https://www.imdb.com/title/tt0468569/> .
+
+<https://www.imdb.com/title/tt0477348/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q13595311>,
+        <http://www.wikidata.org/entity/Q13595531> ;
+    schema:name "No Country for Old Men (2007)" ;
+    schema:url <https://www.imdb.com/title/tt0477348/> .
+
+<https://www.imdb.com/title/tt1205489/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q43203> ;
+    schema:name "Gran Torino (2008)" ;
+    schema:url <https://www.imdb.com/title/tt1205489/> .
+
+<https://www.imdb.com/title/tt1211837/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q558806> ;
+    schema:name "Doctor Strange (2016)" ;
+    schema:url <https://www.imdb.com/title/tt1211837/> .
+
+<https://www.imdb.com/title/tt1345836/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25191> ;
+    schema:name "Dark Knight Rises, The (2012)" ;
+    schema:url <https://www.imdb.com/title/tt1345836/> .
+
+<https://www.imdb.com/title/tt1454468/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q28028> ;
+    schema:name "Gravity (2013)" ;
+    schema:url <https://www.imdb.com/title/tt1454468/> .
+
+<https://www.imdb.com/title/tt2015381/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q717015> ;
+    schema:name "Guardians of the Galaxy (2014)" ;
+    schema:url <https://www.imdb.com/title/tt2015381/> .
+
+<http://www.wikidata.org/entity/Q56094> a schema:Person ;
+    schema:name "Francis Ford Coppola" .
+
+<https://www.imdb.com/title/tt0068646/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q56094> ;
+    schema:name "Godfather, The (1972)" ;
+    schema:url <https://www.imdb.com/title/tt0068646/> .
+
+<https://www.imdb.com/title/tt0137523/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q184903> ;
+    schema:name "Fight Club (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0137523/> .
+
+<http://www.wikidata.org/entity/Q3772> a schema:Person ;
+    schema:name "Quentin Tarantino" ;
+    schema:url <http://www.wikidata.org/entity/Q3772> .
+
