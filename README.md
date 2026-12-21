@@ -18,3 +18,8 @@ Automated pipeline that enriches IMDb movie pages with data from **Wikidata (SPA
    ```bash
    pip install -r requirements.txt
    playwright install chromium
+
+# IMDb Movie Knowledge Graph Enrichment
+
+[![Open Movie Portal](https://img.shields.io/badge/Live_Demo-Movie_Portal-f5c518?style=for-the-badge)](https://kmilos123.github.io/KG_IMDB_Procject_333094/output/tarantino_portal.html)
+[![Open Interactive Graph](https://img.shields.io/badge/Live_Demo-Interactive_PyVis_Graph-3b82f6?style=for-the-badge)](https://kmilos123.github.io/KG_IMDB_Procject_333094/output/tarantino_knowledge_graph_viz.html)
