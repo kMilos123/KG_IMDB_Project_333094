@@ -4,4 +4,3 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .vscode/
-output/annotated_*.html
