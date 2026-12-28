@@ -1296,7 +1296,7 @@ def build_graph_visualization(ttl_path: Path, output_path: Path, portal_filename
     html_content = net.generate_html(name=str(output_path), notebook=False)
 
     portal_link_html = (
-        f'<div style="margin-top:8px;"><a class="kg-btn" style="display:inline-block;text-decoration:none;" href="{html_lib.escape(portal_filename)}">&larr; Open Movie Portal</a></div>'
+        f'<a id="kg-portal-back" href="{html_lib.escape(portal_filename)}">&larr; Back to Movie Portal</a>'
         if portal_filename
         else ""
     )
@@ -1311,6 +1311,13 @@ def build_graph_visualization(ttl_path: Path, output_path: Path, portal_filename
     border: 1px solid #3f3f46; border-top: 3px solid #f5c518; border-radius: 10px;
     padding: 12px 14px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55); font-size: 12.5px; line-height: 1.4;
   }
+  #kg-portal-back {
+    position: fixed; top: 14px; right: 14px; z-index: 9999;
+    padding: 8px 14px; border-radius: 7px; background: #f5c518; color: #111;
+    text-decoration: none; font-weight: 700; font-size: 13px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  }
+  #kg-portal-back:hover { background: #ffd54f; }
   #kg-control-panel.kg-collapsed .kg-panel-body { display: none; }
   .kg-panel-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
   .kg-panel-title { font-weight: 700; font-size: 13.5px; color: #f5c518; }
@@ -1327,7 +1334,7 @@ def build_graph_visualization(ttl_path: Path, output_path: Path, portal_filename
   .kg-actions { display: flex; gap: 6px; margin-top: 10px; align-items: center; justify-content: space-between; }
   #kg-panel-stats { margin-top: 8px; padding-top: 6px; border-top: 1px solid #2e2e33; font-size: 11px; color: #a1a1aa; }
 </style>
-
+__PORTAL_LINK__
 <div id="kg-control-panel">
   <div class="kg-panel-header">
     <span class="kg-panel-title">Graph Filters &amp; Legend</span>
@@ -1386,7 +1393,7 @@ def build_graph_visualization(ttl_path: Path, output_path: Path, portal_filename
       <button type="button" class="kg-btn" id="kg-fit-btn">Fit view</button>
     </div>
 
-    __PORTAL_LINK__
+    
     <div id="kg-panel-stats">Loading stats...</div>
   </div>
 </div>
