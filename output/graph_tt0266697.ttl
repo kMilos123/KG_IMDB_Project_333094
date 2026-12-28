@@ -15,14 +15,14 @@
 <https://www.imdb.com/title/tt0266697/> a schema:Movie,
         schema:Product ;
     schema:additionalProperty [ a schema:PropertyValue ;
-            schema:name "Budget (USD)" ;
-            schema:value "$30,000,000" ],
+            schema:name "Box Office (USD)" ;
+            schema:value "$180,906,076" ],
         [ a schema:PropertyValue ;
             schema:name "MovieLens Rating Polarization (StdDev)" ;
             schema:value "0.84" ],
         [ a schema:PropertyValue ;
-            schema:name "Box Office (USD)" ;
-            schema:value "$180,906,076" ] ;
+            schema:name "Budget (USD)" ;
+            schema:value "$30,000,000" ] ;
     schema:aggregateRating [ a schema:AggregateRating ;
             schema:bestRating "5" ;
             schema:name "MovieLens Community" ;

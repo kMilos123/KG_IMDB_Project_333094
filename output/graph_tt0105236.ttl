@@ -9,14 +9,14 @@
 <https://www.imdb.com/title/tt0105236/> a schema:Movie,
         schema:Product ;
     schema:additionalProperty [ a schema:PropertyValue ;
-            schema:name "Box Office (USD)" ;
-            schema:value "$2,832,029" ],
-        [ a schema:PropertyValue ;
             schema:name "MovieLens Rating Polarization (StdDev)" ;
             schema:value "0.79" ],
         [ a schema:PropertyValue ;
             schema:name "Budget (USD)" ;
-            schema:value "$1,200,000" ] ;
+            schema:value "$1,200,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$2,832,029" ] ;
     schema:aggregateRating [ a schema:AggregateRating ;
             schema:bestRating "5" ;
             schema:name "MovieLens Community" ;

@@ -15,14 +15,14 @@
 <https://www.imdb.com/title/tt0110912/> a schema:Movie,
         schema:Product ;
     schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.95" ],
+        [ a schema:PropertyValue ;
             schema:name "Box Office (USD)" ;
             schema:value "$107,928,762" ],
         [ a schema:PropertyValue ;
             schema:name "Budget (USD)" ;
-            schema:value "$8,000,000" ],
-        [ a schema:PropertyValue ;
-            schema:name "MovieLens Rating Polarization (StdDev)" ;
-            schema:value "0.95" ] ;
+            schema:value "$8,000,000" ] ;
     schema:aggregateRating [ a schema:AggregateRating ;
             schema:bestRating "5" ;
             schema:name "MovieLens Community" ;

@@ -24,11 +24,11 @@
             schema:name "Box Office (USD)" ;
             schema:value "$120,540,719" ],
         [ a schema:PropertyValue ;
-            schema:name "MovieLens Rating Polarization (StdDev)" ;
-            schema:value "0.81" ],
-        [ a schema:PropertyValue ;
             schema:name "Budget (USD)" ;
-            schema:value "$70,000,000" ] ;
+            schema:value "$70,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.81" ] ;
     schema:aggregateRating [ a schema:AggregateRating ;
             schema:bestRating "5" ;
             schema:name "MovieLens Community" ;
