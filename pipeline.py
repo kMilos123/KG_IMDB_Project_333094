@@ -46,12 +46,15 @@ DEFAULT_MOVIE_URLS = [
     "https://www.imdb.com/title/tt1853728/",  # Django Unchained (2012)
 ]
 
-CACHE_DIR = Path("cache")
-PROFILE_DIR = Path("browser_profile")
+BASE_DIR = Path(__file__).resolve().parent
+CACHE_DIR = BASE_DIR / "cache"
+PROFILE_DIR = BASE_DIR / "browser_profile"
 WIKIDATA_CACHE_DIR = CACHE_DIR / "wikidata"
 MOVIELENS_DIR = CACHE_DIR / "movielens"
 POSTERS_DIR = CACHE_DIR / "posters"
-OUTPUT_DIR = Path("output")
+OUTPUT_DIR = BASE_DIR / "output"
+ANNOTATED_DIR = OUTPUT_DIR / "annotated"
+RDF_DIR = OUTPUT_DIR / "rdf"
 
 MOVIELENS_URL = "https://files.grouplens.org/datasets/movielens/ml-latest-small.zip"
 MOVIELENS_ZIP = MOVIELENS_DIR / "ml-latest-small.zip"
@@ -59,7 +62,7 @@ MOVIELENS_ZIP = MOVIELENS_DIR / "ml-latest-small.zip"
 WIKIDATA_ENDPOINT = "https://query.wikidata.org/sparql"
 WIKIDATA_USER_AGENT = (
     "IMDbMovieKGProject/1.0 "
-    "(https://github.com/kMilos123/KG_IMDB_Procject_333094) "
+    "(https://github.com/kMilos123/KG_IMDB_Project_333094) "
     "Python-SPARQLWrapper"
 )
 
@@ -218,14 +221,17 @@ async def fetch_imdb_pages(urls: list[str], offline_mode: bool = False) -> dict[
         raise FileNotFoundError(f"Offline mode enabled and IMDb cache is missing: {missing}")
 
     async with async_playwright() as p:
-        context = await p.chromium.launch_persistent_context(
-            user_data_dir=str(PROFILE_DIR),
-            headless=False,
-            channel="chrome",
-            locale="en-US",
-            viewport={"width": 1280, "height": 800},
-            args=["--disable-blink-features=AutomationControlled"],
-        )
+        launch_kwargs = {
+            "user_data_dir": str(PROFILE_DIR),
+            "headless": False,
+            "locale": "en-US",
+            "viewport": {"width": 1280, "height": 800},
+            "args": ["--disable-blink-features=AutomationControlled"],
+        }
+        try:
+            context = await p.chromium.launch_persistent_context(channel="chrome", **launch_kwargs)
+        except Exception:
+            context = await p.chromium.launch_persistent_context(**launch_kwargs)
         page = context.pages[0] if context.pages else await context.new_page()
 
         for imdb_id, url, cache_file in urls_to_fetch:
@@ -920,12 +926,13 @@ def _add_microdata_item(item: dict, graph: Graph) -> URIRef | BNode:
 
 def extract_rdf_from_annotated_pages(movies: list[dict], merged_ttl_path: Path) -> Graph:
     """Extract Microdata from each annotated HTML page into per-movie and merged Turtle graphs."""
+    RDF_DIR.mkdir(parents=True, exist_ok=True)
     extracted_graph = Graph()
     extracted_graph.bind("schema", SCHEMA)
 
     for m in movies:
         iid = m["imdb_id"]
-        html_file = OUTPUT_DIR / f"annotated_{iid}.html"
+        html_file = ANNOTATED_DIR / f"annotated_{iid}.html"
         html_text = html_file.read_text(encoding="utf-8")
 
         extracted = extruct.extract(
@@ -942,9 +949,9 @@ def extract_rdf_from_annotated_pages(movies: list[dict], merged_ttl_path: Path) 
             _add_microdata_item(item, single_graph)
             _add_microdata_item(item, extracted_graph)
 
-        ttl_path = OUTPUT_DIR / f"graph_{iid}.ttl"
+        ttl_path = RDF_DIR / f"graph_{iid}.ttl"
         single_graph.serialize(destination=str(ttl_path), format="turtle")
-        print(f"Extracted {html_file.name}: {len(md_items)} root item(s), {len(single_graph)} triples -> {ttl_path.name}")
+        print(f"Extracted {html_file.name}: {len(md_items)} root item(s), {len(single_graph)} triples -> rdf/{ttl_path.name}")
 
     extracted_graph.serialize(destination=str(merged_ttl_path), format="turtle")
     print(f"Saved merged knowledge graph: {merged_ttl_path} ({len(extracted_graph)} unique triples)")
@@ -1311,13 +1318,6 @@ def build_graph_visualization(ttl_path: Path, output_path: Path, portal_filename
     border: 1px solid #3f3f46; border-top: 3px solid #f5c518; border-radius: 10px;
     padding: 12px 14px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55); font-size: 12.5px; line-height: 1.4;
   }
-  #kg-portal-back {
-    position: fixed; top: 14px; right: 14px; z-index: 9999;
-    padding: 8px 14px; border-radius: 7px; background: #f5c518; color: #111;
-    text-decoration: none; font-weight: 700; font-size: 13px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
-  }
-  #kg-portal-back:hover { background: #ffd54f; }
   #kg-control-panel.kg-collapsed .kg-panel-body { display: none; }
   .kg-panel-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
   .kg-panel-title { font-weight: 700; font-size: 13.5px; color: #f5c518; }
@@ -1333,7 +1333,15 @@ def build_graph_visualization(ttl_path: Path, output_path: Path, portal_filename
   .kg-legend-line { display: inline-block; width: 14px; height: 3px; border-radius: 2px; flex-shrink: 0; }
   .kg-actions { display: flex; gap: 6px; margin-top: 10px; align-items: center; justify-content: space-between; }
   #kg-panel-stats { margin-top: 8px; padding-top: 6px; border-top: 1px solid #2e2e33; font-size: 11px; color: #a1a1aa; }
+  #kg-portal-back {
+    position: fixed; top: 14px; right: 14px; z-index: 9999;
+    padding: 8px 14px; border-radius: 7px; background: #f5c518; color: #111;
+    text-decoration: none; font-weight: 700; font-size: 13px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  }
+  #kg-portal-back:hover { background: #ffd54f; }
 </style>
+
 __PORTAL_LINK__
 <div id="kg-control-panel">
   <div class="kg-panel-header">
@@ -1393,7 +1401,6 @@ __PORTAL_LINK__
       <button type="button" class="kg-btn" id="kg-fit-btn">Fit view</button>
     </div>
 
-    
     <div id="kg-panel-stats">Loading stats...</div>
   </div>
 </div>
@@ -1806,10 +1813,10 @@ function renderDetail() {
 
   const extLinkItems = [
     `<a class="ext-chip" href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">IMDb (${esc(m.imdbId)})</a>`,
-    `<a class="ext-chip" href="graph_${esc(m.imdbId)}.ttl" target="_blank" rel="noopener noreferrer">RDF Turtle (.ttl)</a>`,
+    `<a class="ext-chip" href="rdf/graph_${esc(m.imdbId)}.ttl" target="_blank" rel="noopener noreferrer">RDF Turtle (.ttl)</a>`,
   ];
   if (DATA.includeMicrodataLink) {
-    extLinkItems.push(`<a class="ext-chip" href="annotated_${esc(m.imdbId)}.html" target="_blank" rel="noopener noreferrer">Microdata HTML</a>`);
+    extLinkItems.push(`<a class="ext-chip" href="annotated/annotated_${esc(m.imdbId)}.html" target="_blank" rel="noopener noreferrer">Microdata HTML</a>`);
   }
   m.sameAs.forEach(s => {
     extLinkItems.push(`<a class="ext-chip" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`);
@@ -1946,7 +1953,9 @@ def run_pipeline(
     include_microdata_link: bool = False,
 ) -> dict:
     """Run the complete end-to-end IMDb movie knowledge graph pipeline."""
-    OUTPUT_DIR.mkdir(exist_ok=True)
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    ANNOTATED_DIR.mkdir(parents=True, exist_ok=True)
+    RDF_DIR.mkdir(parents=True, exist_ok=True)
     merged_ttl_path = OUTPUT_DIR / f"{project_name}_knowledge_graph.ttl"
     viz_path = OUTPUT_DIR / f"{project_name}_knowledge_graph_viz.html"
     portal_path = OUTPUT_DIR / f"{project_name}_portal.html"
@@ -1984,7 +1993,7 @@ def run_pipeline(
             ml=movielens_movies[iid],
             wd_lookup=all_wikidata,
         )
-        out_path = OUTPUT_DIR / f"annotated_{iid}.html"
+        out_path = ANNOTATED_DIR / f"annotated_{iid}.html"
         out_path.write_text(enriched_html, encoding="utf-8")
         print(f"Generated {out_path} ({len(enriched_html):,} chars)")
 

@@ -1,0 +1,80 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q25078> a schema:Person ;
+    schema:name "Terry Gilliam" .
+
+<http://www.wikidata.org/entity/Q25132> a schema:Person ;
+    schema:name "Paul Thomas Anderson" .
+
+<http://www.wikidata.org/entity/Q286890> a schema:Person ;
+    schema:name "Harold Ramis" .
+
+<http://www.wikidata.org/entity/Q44414> a schema:Person ;
+    schema:name "Trey Parker" .
+
+<http://www.wikidata.org/entity/Q489831> a schema:Person ;
+    schema:name "Kevin Smith" .
+
+<https://www.imdb.com/title/tt0120663/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "1.1" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$162,357,699" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$65,000,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "53" ;
+            schema:ratingValue "3.46" ] ;
+    schema:datePublished "1999-07-16" ;
+    schema:description "A Manhattan doctor embarks on a bizarre, night-long odyssey after his wife's admission of unfulfilled longing." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Drama",
+        "Mystery",
+        "Thriller" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BZTQ0MmM5MDAtYmYyZS00MzlmLTlhZTAtZDJlZWY5ZTZkZjZmXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0088846/>,
+        <https://www.imdb.com/title/tt0109445/>,
+        <https://www.imdb.com/title/tt0122933/>,
+        <https://www.imdb.com/title/tt0158983/>,
+        <https://www.imdb.com/title/tt0175880/> ;
+    schema:keywords "sexuality" ;
+    schema:name "Eyes Wide Shut" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q209481>,
+        <https://en.wikipedia.org/wiki/Eyes_Wide_Shut> ;
+    schema:url <https://www.imdb.com/title/tt0120663/> .
+
+<http://www.wikidata.org/entity/Q2001> a schema:Person ;
+    schema:name "Stanley Kubrick" ;
+    schema:url <http://www.wikidata.org/entity/Q2001> .
+
+<https://www.imdb.com/title/tt0088846/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25078> ;
+    schema:name "Brazil (1985)" ;
+    schema:url <https://www.imdb.com/title/tt0088846/> .
+
+<https://www.imdb.com/title/tt0109445/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q489831> ;
+    schema:name "Clerks (1994)" ;
+    schema:url <https://www.imdb.com/title/tt0109445/> .
+
+<https://www.imdb.com/title/tt0122933/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q286890> ;
+    schema:name "Analyze This (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0122933/> .
+
+<https://www.imdb.com/title/tt0158983/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q44414> ;
+    schema:name "South Park: Bigger, Longer and Uncut (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0158983/> .
+
+<https://www.imdb.com/title/tt0175880/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25132> ;
+    schema:name "Magnolia (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0175880/> .
+

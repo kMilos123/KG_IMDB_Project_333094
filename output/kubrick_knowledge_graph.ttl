@@ -1,0 +1,484 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q13595311> a schema:Person ;
+    schema:name "Joel Coen" .
+
+<http://www.wikidata.org/entity/Q13595531> a schema:Person ;
+    schema:name "Ethan Coen" .
+
+<http://www.wikidata.org/entity/Q166159> a schema:Person ;
+    schema:name "Terry Jones" .
+
+<http://www.wikidata.org/entity/Q184903> a schema:Person ;
+    schema:name "David Fincher" .
+
+<http://www.wikidata.org/entity/Q24829> a schema:Person ;
+    schema:name "Orson Welles" .
+
+<http://www.wikidata.org/entity/Q25132> a schema:Person ;
+    schema:name "Paul Thomas Anderson" .
+
+<http://www.wikidata.org/entity/Q262130> a schema:Person ;
+    schema:name "Richard Donner" .
+
+<http://www.wikidata.org/entity/Q285084> a schema:Person ;
+    schema:name "Mamoru Oshii" .
+
+<http://www.wikidata.org/entity/Q286890> a schema:Person ;
+    schema:name "Harold Ramis" .
+
+<http://www.wikidata.org/entity/Q42574> a schema:Person ;
+    schema:name "James Cameron" .
+
+<http://www.wikidata.org/entity/Q44414> a schema:Person ;
+    schema:name "Trey Parker" .
+
+<http://www.wikidata.org/entity/Q484779> a schema:Person ;
+    schema:name "Luc Besson" .
+
+<http://www.wikidata.org/entity/Q489831> a schema:Person ;
+    schema:name "Kevin Smith" .
+
+<http://www.wikidata.org/entity/Q51552> a schema:Person ;
+    schema:name "Roman Polanski" .
+
+<http://www.wikidata.org/entity/Q55260> a schema:Person ;
+    schema:name "David Lean" .
+
+<http://www.wikidata.org/entity/Q56005> a schema:Person ;
+    schema:name "Ridley Scott" .
+
+<http://www.wikidata.org/entity/Q56094> a schema:Person ;
+    schema:name "Francis Ford Coppola" .
+
+<http://www.wikidata.org/entity/Q7374> a schema:Person ;
+    schema:name "Alfred Hitchcock" .
+
+<https://www.imdb.com/title/tt0050825/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$935,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "N/A" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.52" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "12" ;
+            schema:ratingValue "4.54" ] ;
+    schema:datePublished "1957-12-25" ;
+    schema:description "A colonel defends three of his soldiers in a court-martial after they abandon a suicidal attack." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Drama",
+        "War" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BNmQ2NmI2ODYtMDQzNS00NzQyLTkzZjgtZmZlYTQ5MTc1OWU3XkEyXkFqcGc@._V1_.jpg> ;
+    schema:keywords "court",
+        "military" ;
+    schema:name "Paths of Glory" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q747936>,
+        <https://en.wikipedia.org/wiki/Paths_of_Glory> ;
+    schema:url <https://www.imdb.com/title/tt0050825/> .
+
+<https://www.imdb.com/title/tt0057012/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.8" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$9,440,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$1,800,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "97" ;
+            schema:ratingValue "4.27" ] ;
+    schema:award "BAFTA Award for Best British Film",
+        "BAFTA Award for Best Film",
+        "Bodil Award for Best Non-American Film",
+        "Hugo Award for Best Dramatic Presentation",
+        "New York Film Critics Circle Award for Best Director",
+        "United Nations Awards" ;
+    schema:datePublished "1964-01-29" ;
+    schema:description "After a rogue U.S. general orders an unauthorized nuclear attack on the Soviet Union, leaders in the War Room race to prevent global catastrophe." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Comedy",
+        "War" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BMjFjYzBlOTktMTI2OS00ZWVhLTgxMDUtNzAwODY2NmI3YTAzXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0054215/>,
+        <https://www.imdb.com/title/tt0056172/>,
+        <https://www.imdb.com/title/tt0078788/>,
+        <https://www.imdb.com/title/tt0088846/>,
+        <https://www.imdb.com/title/tt0113568/> ;
+    schema:keywords "atomic bomb",
+        "black comedy",
+        "dark comedy",
+        "purity of essence",
+        "quirky",
+        "satire",
+        "slim pickens" ;
+    schema:name "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q105702>,
+        <https://en.wikipedia.org/wiki/Dr._Strangelove> ;
+    schema:url <https://www.imdb.com/title/tt0057012/> .
+
+<https://www.imdb.com/title/tt0072684/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$20,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.92" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$11,000,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "7" ;
+            schema:ratingValue "3.71" ] ;
+    schema:award "Academy Award for Best Cinematography",
+        "Academy Award for Best Costume Design",
+        "Academy Award for Best Original Song Score",
+        "Academy Award for Best Production Design",
+        "National Board of Review Award for Best Film",
+        "National Board of Review: Top Ten Films" ;
+    schema:datePublished "1975-12-18" ;
+    schema:description "An Irish rogue wins the heart of a rich widow and assumes her dead husband's aristocratic position in 18th-century England." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Adventure",
+        "Drama",
+        "War" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BNmM2MGQ5Y2UtYzA3ZC00ZDJlLTkwNDYtMjBmZGExZDJiN2RlXkEyXkFqcGc@._V1_.jpg> ;
+    schema:name "Barry Lyndon" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q471716>,
+        <https://en.wikipedia.org/wiki/Barry_Lyndon> ;
+    schema:url <https://www.imdb.com/title/tt0072684/> .
+
+<https://www.imdb.com/title/tt0081505/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$19,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.76" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$45,634,352" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "109" ;
+            schema:ratingValue "4.08" ] ;
+    schema:datePublished "1980-06-13" ;
+    schema:description "Aspiring author Jack Torrance must survive winter isolation at the Overlook Hotel, but writer's block and supernatural forces threaten his sanity, all while his psychic son Danny sees horrors that predict the family's violent unra..." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Drama",
+        "Horror" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0063522/>,
+        <https://www.imdb.com/title/tt0075005/>,
+        <https://www.imdb.com/title/tt0110413/>,
+        <https://www.imdb.com/title/tt0110912/>,
+        <https://www.imdb.com/title/tt0137523/> ;
+    schema:keywords "atmospheric",
+        "disturbing",
+        "horror",
+        "jack nicholson",
+        "masterpiece",
+        "psychological",
+        "stanley kubrick",
+        "suspense" ;
+    schema:name "The Shining" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q186341>,
+        <https://en.wikipedia.org/wiki/The_Shining_(film)> ;
+    schema:url <https://www.imdb.com/title/tt0081505/> .
+
+<https://www.imdb.com/title/tt0093058/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.81" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$30,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$46,300,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "102" ;
+            schema:ratingValue "4.1" ] ;
+    schema:award "Boston Society of Film Critics Award for Best Director",
+        "Boston Society of Film Critics Award for Best Supporting Actor",
+        "David di Donatello for Best Producer",
+        "National Board of Review: Top Ten Films" ;
+    schema:datePublished "1987-07-10" ;
+    schema:description "A pragmatic U.S. Marine observes the dehumanizing effects the Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Drama",
+        "War" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BYWUzNzZkNzUtNDdiYy00Nzk5LTgxMmItNTk0MjRjNjdjNDA0XkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0083658/>,
+        <https://www.imdb.com/title/tt0090605/>,
+        <https://www.imdb.com/title/tt0099685/>,
+        <https://www.imdb.com/title/tt0105236/>,
+        <https://www.imdb.com/title/tt0118715/> ;
+    schema:keywords "anti-war",
+        "vietnam" ;
+    schema:name "Full Metal Jacket" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q243439>,
+        <https://en.wikipedia.org/wiki/Full_Metal_Jacket> ;
+    schema:url <https://www.imdb.com/title/tt0093058/> .
+
+<https://www.imdb.com/title/tt0120663/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "1.1" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$162,357,699" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$65,000,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "53" ;
+            schema:ratingValue "3.46" ] ;
+    schema:datePublished "1999-07-16" ;
+    schema:description "A Manhattan doctor embarks on a bizarre, night-long odyssey after his wife's admission of unfulfilled longing." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Drama",
+        "Mystery",
+        "Thriller" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BZTQ0MmM5MDAtYmYyZS00MzlmLTlhZTAtZDJlZWY5ZTZkZjZmXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0088846/>,
+        <https://www.imdb.com/title/tt0109445/>,
+        <https://www.imdb.com/title/tt0122933/>,
+        <https://www.imdb.com/title/tt0158983/>,
+        <https://www.imdb.com/title/tt0175880/> ;
+    schema:keywords "sexuality" ;
+    schema:name "Eyes Wide Shut" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q209481>,
+        <https://en.wikipedia.org/wiki/Eyes_Wide_Shut> ;
+    schema:url <https://www.imdb.com/title/tt0120663/> .
+
+<http://www.wikidata.org/entity/Q25078> a schema:Person ;
+    schema:name "Terry Gilliam" .
+
+<http://www.wikidata.org/entity/Q3772> a schema:Person ;
+    schema:name "Quentin Tarantino" .
+
+<http://www.wikidata.org/entity/Q41148> a schema:Person ;
+    schema:name "Martin Scorsese" .
+
+<https://www.imdb.com/title/tt0033467/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q24829> ;
+    schema:name "Citizen Kane (1941)" ;
+    schema:url <https://www.imdb.com/title/tt0033467/> .
+
+<https://www.imdb.com/title/tt0054215/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q7374> ;
+    schema:name "Psycho (1960)" ;
+    schema:url <https://www.imdb.com/title/tt0054215/> .
+
+<https://www.imdb.com/title/tt0056172/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q55260> ;
+    schema:name "Lawrence of Arabia (1962)" ;
+    schema:url <https://www.imdb.com/title/tt0056172/> .
+
+<https://www.imdb.com/title/tt0062622/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "1.1" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$146,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$10,500,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "109" ;
+            schema:ratingValue "3.89" ] ;
+    schema:award "Academy Award for Best Visual Effects",
+        "BAFTA Award for Best Sound",
+        "David di Donatello for best foreign production",
+        "Hugo Award for Best Dramatic Presentation",
+        "Kansas City Film Critics Circle Award for Best Director",
+        "Kansas City Film Critics Circle Award for Best Film",
+        "National Board of Review: Top Ten Films" ;
+    schema:datePublished "1968-05-12" ;
+    schema:description "When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two scientists and one supercomputer is dispatched to Jupiter to find its origins." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Adventure",
+        "Sci-Fi" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0066921/>,
+        <https://www.imdb.com/title/tt0075314/>,
+        <https://www.imdb.com/title/tt0078788/>,
+        <https://www.imdb.com/title/tt0083658/>,
+        <https://www.imdb.com/title/tt0088846/> ;
+    schema:keywords "aliens",
+        "apes",
+        "arthur c. clarke",
+        "artificial intelligence",
+        "atmospheric",
+        "cinematography",
+        "hal",
+        "space" ;
+    schema:name "2001: A Space Odyssey",
+        "2001: A Space Odyssey (1968)" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q103474>,
+        <https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey> ;
+    schema:url <https://www.imdb.com/title/tt0062622/> .
+
+<https://www.imdb.com/title/tt0063522/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q51552> ;
+    schema:name "Rosemary's Baby (1968)" ;
+    schema:url <https://www.imdb.com/title/tt0063522/> .
+
+<https://www.imdb.com/title/tt0066921/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$26,589,355" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$2,200,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "1.01" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "120" ;
+            schema:ratingValue "4.0" ] ;
+    schema:award "Hugo Award for Best Dramatic Presentation" ;
+    schema:datePublished "1972-02-02" ;
+    schema:description "Alex DeLarge and his droogs barbarize a decaying near-future." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Crime",
+        "Sci-Fi" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BMTY3MjM1Mzc4N15BMl5BanBnXkFtZTgwODM0NzAxMDE@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0033467/>,
+        <https://www.imdb.com/title/tt0062622/>,
+        <https://www.imdb.com/title/tt0071853/>,
+        <https://www.imdb.com/title/tt0088846/>,
+        <https://www.imdb.com/title/tt0113568/> ;
+    schema:keywords "brainwashing" ;
+    schema:name "A Clockwork Orange",
+        "Clockwork Orange, A (1971)" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q181086>,
+        <https://en.wikipedia.org/wiki/A_Clockwork_Orange_(film)> ;
+    schema:url <https://www.imdb.com/title/tt0066921/> .
+
+<https://www.imdb.com/title/tt0071853/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q166159>,
+        <http://www.wikidata.org/entity/Q25078> ;
+    schema:name "Monty Python and the Holy Grail (1975)" ;
+    schema:url <https://www.imdb.com/title/tt0071853/> .
+
+<https://www.imdb.com/title/tt0075005/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q262130> ;
+    schema:name "Omen, The (1976)" ;
+    schema:url <https://www.imdb.com/title/tt0075005/> .
+
+<https://www.imdb.com/title/tt0075314/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q41148> ;
+    schema:name "Taxi Driver (1976)" ;
+    schema:url <https://www.imdb.com/title/tt0075314/> .
+
+<https://www.imdb.com/title/tt0090605/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q42574> ;
+    schema:name "Aliens (1986)" ;
+    schema:url <https://www.imdb.com/title/tt0090605/> .
+
+<https://www.imdb.com/title/tt0099685/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q41148> ;
+    schema:name "Goodfellas (1990)" ;
+    schema:url <https://www.imdb.com/title/tt0099685/> .
+
+<https://www.imdb.com/title/tt0105236/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:name "Reservoir Dogs (1992)" ;
+    schema:url <https://www.imdb.com/title/tt0105236/> .
+
+<https://www.imdb.com/title/tt0109445/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q489831> ;
+    schema:name "Clerks (1994)" ;
+    schema:url <https://www.imdb.com/title/tt0109445/> .
+
+<https://www.imdb.com/title/tt0110413/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q484779> ;
+    schema:name "Léon: The Professional (a.k.a. The Professional) (Léon) (1994)" ;
+    schema:url <https://www.imdb.com/title/tt0110413/> .
+
+<https://www.imdb.com/title/tt0110912/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:name "Pulp Fiction (1994)" ;
+    schema:url <https://www.imdb.com/title/tt0110912/> .
+
+<https://www.imdb.com/title/tt0118715/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q13595311>,
+        <http://www.wikidata.org/entity/Q13595531> ;
+    schema:name "Big Lebowski, The (1998)" ;
+    schema:url <https://www.imdb.com/title/tt0118715/> .
+
+<https://www.imdb.com/title/tt0122933/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q286890> ;
+    schema:name "Analyze This (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0122933/> .
+
+<https://www.imdb.com/title/tt0137523/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q184903> ;
+    schema:name "Fight Club (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0137523/> .
+
+<https://www.imdb.com/title/tt0158983/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q44414> ;
+    schema:name "South Park: Bigger, Longer and Uncut (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0158983/> .
+
+<https://www.imdb.com/title/tt0175880/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25132> ;
+    schema:name "Magnolia (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0175880/> .
+
+<https://www.imdb.com/title/tt0078788/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q56094> ;
+    schema:name "Apocalypse Now (1979)" ;
+    schema:url <https://www.imdb.com/title/tt0078788/> .
+
+<https://www.imdb.com/title/tt0083658/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q56005> ;
+    schema:name "Blade Runner (1982)" ;
+    schema:url <https://www.imdb.com/title/tt0083658/> .
+
+<https://www.imdb.com/title/tt0113568/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q285084> ;
+    schema:name "Ghost in the Shell (Kôkaku kidôtai) (1995)" ;
+    schema:url <https://www.imdb.com/title/tt0113568/> .
+
+<https://www.imdb.com/title/tt0088846/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25078> ;
+    schema:name "Brazil (1985)" ;
+    schema:url <https://www.imdb.com/title/tt0088846/> .
+
+<http://www.wikidata.org/entity/Q2001> a schema:Person ;
+    schema:name "Stanley Kubrick" ;
+    schema:url <http://www.wikidata.org/entity/Q2001> .
+

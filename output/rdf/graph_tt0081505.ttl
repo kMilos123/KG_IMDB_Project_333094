@@ -1,0 +1,86 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q184903> a schema:Person ;
+    schema:name "David Fincher" .
+
+<http://www.wikidata.org/entity/Q262130> a schema:Person ;
+    schema:name "Richard Donner" .
+
+<http://www.wikidata.org/entity/Q3772> a schema:Person ;
+    schema:name "Quentin Tarantino" .
+
+<http://www.wikidata.org/entity/Q484779> a schema:Person ;
+    schema:name "Luc Besson" .
+
+<http://www.wikidata.org/entity/Q51552> a schema:Person ;
+    schema:name "Roman Polanski" .
+
+<https://www.imdb.com/title/tt0081505/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.76" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$19,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$45,634,352" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "109" ;
+            schema:ratingValue "4.08" ] ;
+    schema:datePublished "1980-06-13" ;
+    schema:description "Aspiring author Jack Torrance must survive winter isolation at the Overlook Hotel, but writer's block and supernatural forces threaten his sanity, all while his psychic son Danny sees horrors that predict the family's violent unra..." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Drama",
+        "Horror" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0063522/>,
+        <https://www.imdb.com/title/tt0075005/>,
+        <https://www.imdb.com/title/tt0110413/>,
+        <https://www.imdb.com/title/tt0110912/>,
+        <https://www.imdb.com/title/tt0137523/> ;
+    schema:keywords "atmospheric",
+        "disturbing",
+        "horror",
+        "jack nicholson",
+        "masterpiece",
+        "psychological",
+        "stanley kubrick",
+        "suspense" ;
+    schema:name "The Shining" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q186341>,
+        <https://en.wikipedia.org/wiki/The_Shining_(film)> ;
+    schema:url <https://www.imdb.com/title/tt0081505/> .
+
+<http://www.wikidata.org/entity/Q2001> a schema:Person ;
+    schema:name "Stanley Kubrick" ;
+    schema:url <http://www.wikidata.org/entity/Q2001> .
+
+<https://www.imdb.com/title/tt0063522/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q51552> ;
+    schema:name "Rosemary's Baby (1968)" ;
+    schema:url <https://www.imdb.com/title/tt0063522/> .
+
+<https://www.imdb.com/title/tt0075005/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q262130> ;
+    schema:name "Omen, The (1976)" ;
+    schema:url <https://www.imdb.com/title/tt0075005/> .
+
+<https://www.imdb.com/title/tt0110413/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q484779> ;
+    schema:name "Léon: The Professional (a.k.a. The Professional) (Léon) (1994)" ;
+    schema:url <https://www.imdb.com/title/tt0110413/> .
+
+<https://www.imdb.com/title/tt0110912/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q3772> ;
+    schema:name "Pulp Fiction (1994)" ;
+    schema:url <https://www.imdb.com/title/tt0110912/> .
+
+<https://www.imdb.com/title/tt0137523/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q184903> ;
+    schema:name "Fight Club (1999)" ;
+    schema:url <https://www.imdb.com/title/tt0137523/> .
+

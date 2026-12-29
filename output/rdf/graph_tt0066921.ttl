@@ -1,0 +1,78 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q166159> a schema:Person ;
+    schema:name "Terry Jones" .
+
+<http://www.wikidata.org/entity/Q24829> a schema:Person ;
+    schema:name "Orson Welles" .
+
+<http://www.wikidata.org/entity/Q285084> a schema:Person ;
+    schema:name "Mamoru Oshii" .
+
+<https://www.imdb.com/title/tt0066921/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$26,589,355" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "1.01" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$2,200,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "120" ;
+            schema:ratingValue "4.0" ] ;
+    schema:award "Hugo Award for Best Dramatic Presentation" ;
+    schema:datePublished "1972-02-02" ;
+    schema:description "Alex DeLarge and his droogs barbarize a decaying near-future." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Crime",
+        "Sci-Fi" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BMTY3MjM1Mzc4N15BMl5BanBnXkFtZTgwODM0NzAxMDE@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0033467/>,
+        <https://www.imdb.com/title/tt0062622/>,
+        <https://www.imdb.com/title/tt0071853/>,
+        <https://www.imdb.com/title/tt0088846/>,
+        <https://www.imdb.com/title/tt0113568/> ;
+    schema:keywords "brainwashing" ;
+    schema:name "A Clockwork Orange" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q181086>,
+        <https://en.wikipedia.org/wiki/A_Clockwork_Orange_(film)> ;
+    schema:url <https://www.imdb.com/title/tt0066921/> .
+
+<http://www.wikidata.org/entity/Q25078> a schema:Person ;
+    schema:name "Terry Gilliam" .
+
+<https://www.imdb.com/title/tt0033467/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q24829> ;
+    schema:name "Citizen Kane (1941)" ;
+    schema:url <https://www.imdb.com/title/tt0033467/> .
+
+<https://www.imdb.com/title/tt0062622/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:name "2001: A Space Odyssey (1968)" ;
+    schema:url <https://www.imdb.com/title/tt0062622/> .
+
+<https://www.imdb.com/title/tt0071853/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q166159>,
+        <http://www.wikidata.org/entity/Q25078> ;
+    schema:name "Monty Python and the Holy Grail (1975)" ;
+    schema:url <https://www.imdb.com/title/tt0071853/> .
+
+<https://www.imdb.com/title/tt0088846/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25078> ;
+    schema:name "Brazil (1985)" ;
+    schema:url <https://www.imdb.com/title/tt0088846/> .
+
+<https://www.imdb.com/title/tt0113568/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q285084> ;
+    schema:name "Ghost in the Shell (Kôkaku kidôtai) (1995)" ;
+    schema:url <https://www.imdb.com/title/tt0113568/> .
+
+<http://www.wikidata.org/entity/Q2001> a schema:Person ;
+    schema:name "Stanley Kubrick" ;
+    schema:url <http://www.wikidata.org/entity/Q2001> .
+

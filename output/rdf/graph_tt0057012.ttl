@@ -1,0 +1,91 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q25078> a schema:Person ;
+    schema:name "Terry Gilliam" .
+
+<http://www.wikidata.org/entity/Q285084> a schema:Person ;
+    schema:name "Mamoru Oshii" .
+
+<http://www.wikidata.org/entity/Q55260> a schema:Person ;
+    schema:name "David Lean" .
+
+<http://www.wikidata.org/entity/Q56094> a schema:Person ;
+    schema:name "Francis Ford Coppola" .
+
+<http://www.wikidata.org/entity/Q7374> a schema:Person ;
+    schema:name "Alfred Hitchcock" .
+
+<https://www.imdb.com/title/tt0057012/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$1,800,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.8" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$9,440,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "97" ;
+            schema:ratingValue "4.27" ] ;
+    schema:award "BAFTA Award for Best British Film",
+        "BAFTA Award for Best Film",
+        "Bodil Award for Best Non-American Film",
+        "Hugo Award for Best Dramatic Presentation",
+        "New York Film Critics Circle Award for Best Director",
+        "United Nations Awards" ;
+    schema:datePublished "1964-01-29" ;
+    schema:description "After a rogue U.S. general orders an unauthorized nuclear attack on the Soviet Union, leaders in the War Room race to prevent global catastrophe." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Comedy",
+        "War" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BMjFjYzBlOTktMTI2OS00ZWVhLTgxMDUtNzAwODY2NmI3YTAzXkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0054215/>,
+        <https://www.imdb.com/title/tt0056172/>,
+        <https://www.imdb.com/title/tt0078788/>,
+        <https://www.imdb.com/title/tt0088846/>,
+        <https://www.imdb.com/title/tt0113568/> ;
+    schema:keywords "atomic bomb",
+        "black comedy",
+        "dark comedy",
+        "purity of essence",
+        "quirky",
+        "satire",
+        "slim pickens" ;
+    schema:name "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q105702>,
+        <https://en.wikipedia.org/wiki/Dr._Strangelove> ;
+    schema:url <https://www.imdb.com/title/tt0057012/> .
+
+<http://www.wikidata.org/entity/Q2001> a schema:Person ;
+    schema:name "Stanley Kubrick" ;
+    schema:url <http://www.wikidata.org/entity/Q2001> .
+
+<https://www.imdb.com/title/tt0054215/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q7374> ;
+    schema:name "Psycho (1960)" ;
+    schema:url <https://www.imdb.com/title/tt0054215/> .
+
+<https://www.imdb.com/title/tt0056172/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q55260> ;
+    schema:name "Lawrence of Arabia (1962)" ;
+    schema:url <https://www.imdb.com/title/tt0056172/> .
+
+<https://www.imdb.com/title/tt0078788/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q56094> ;
+    schema:name "Apocalypse Now (1979)" ;
+    schema:url <https://www.imdb.com/title/tt0078788/> .
+
+<https://www.imdb.com/title/tt0088846/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25078> ;
+    schema:name "Brazil (1985)" ;
+    schema:url <https://www.imdb.com/title/tt0088846/> .
+
+<https://www.imdb.com/title/tt0113568/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q285084> ;
+    schema:name "Ghost in the Shell (Kôkaku kidôtai) (1995)" ;
+    schema:url <https://www.imdb.com/title/tt0113568/> .
+

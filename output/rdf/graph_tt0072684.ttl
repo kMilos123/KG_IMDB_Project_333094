@@ -1,0 +1,40 @@
+@prefix schema: <https://schema.org/> .
+
+<https://www.imdb.com/title/tt0072684/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$20,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$11,000,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "0.92" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "7" ;
+            schema:ratingValue "3.71" ] ;
+    schema:award "Academy Award for Best Cinematography",
+        "Academy Award for Best Costume Design",
+        "Academy Award for Best Original Song Score",
+        "Academy Award for Best Production Design",
+        "National Board of Review Award for Best Film",
+        "National Board of Review: Top Ten Films" ;
+    schema:datePublished "1975-12-18" ;
+    schema:description "An Irish rogue wins the heart of a rich widow and assumes her dead husband's aristocratic position in 18th-century England." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Adventure",
+        "Drama",
+        "War" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BNmM2MGQ5Y2UtYzA3ZC00ZDJlLTkwNDYtMjBmZGExZDJiN2RlXkEyXkFqcGc@._V1_.jpg> ;
+    schema:name "Barry Lyndon" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q471716>,
+        <https://en.wikipedia.org/wiki/Barry_Lyndon> ;
+    schema:url <https://www.imdb.com/title/tt0072684/> .
+
+<http://www.wikidata.org/entity/Q2001> a schema:Person ;
+    schema:name "Stanley Kubrick" ;
+    schema:url <http://www.wikidata.org/entity/Q2001> .
+

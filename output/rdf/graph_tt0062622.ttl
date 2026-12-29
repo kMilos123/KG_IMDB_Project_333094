@@ -1,0 +1,90 @@
+@prefix schema: <https://schema.org/> .
+
+<http://www.wikidata.org/entity/Q25078> a schema:Person ;
+    schema:name "Terry Gilliam" .
+
+<http://www.wikidata.org/entity/Q41148> a schema:Person ;
+    schema:name "Martin Scorsese" .
+
+<http://www.wikidata.org/entity/Q56005> a schema:Person ;
+    schema:name "Ridley Scott" .
+
+<http://www.wikidata.org/entity/Q56094> a schema:Person ;
+    schema:name "Francis Ford Coppola" .
+
+<https://www.imdb.com/title/tt0062622/> a schema:Movie,
+        schema:Product ;
+    schema:additionalProperty [ a schema:PropertyValue ;
+            schema:name "Budget (USD)" ;
+            schema:value "$10,500,000" ],
+        [ a schema:PropertyValue ;
+            schema:name "MovieLens Rating Polarization (StdDev)" ;
+            schema:value "1.1" ],
+        [ a schema:PropertyValue ;
+            schema:name "Box Office (USD)" ;
+            schema:value "$146,000,000" ] ;
+    schema:aggregateRating [ a schema:AggregateRating ;
+            schema:bestRating "5" ;
+            schema:name "MovieLens Community" ;
+            schema:ratingCount "109" ;
+            schema:ratingValue "3.89" ] ;
+    schema:award "Academy Award for Best Visual Effects",
+        "BAFTA Award for Best Sound",
+        "David di Donatello for best foreign production",
+        "Hugo Award for Best Dramatic Presentation",
+        "Kansas City Film Critics Circle Award for Best Director",
+        "Kansas City Film Critics Circle Award for Best Film",
+        "National Board of Review: Top Ten Films" ;
+    schema:datePublished "1968-05-12" ;
+    schema:description "When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two scientists and one supercomputer is dispatched to Jupiter to find its origins." ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:genre "Adventure",
+        "Sci-Fi" ;
+    schema:image <https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_.jpg> ;
+    schema:isSimilarTo <https://www.imdb.com/title/tt0066921/>,
+        <https://www.imdb.com/title/tt0075314/>,
+        <https://www.imdb.com/title/tt0078788/>,
+        <https://www.imdb.com/title/tt0083658/>,
+        <https://www.imdb.com/title/tt0088846/> ;
+    schema:keywords "aliens",
+        "apes",
+        "arthur c. clarke",
+        "artificial intelligence",
+        "atmospheric",
+        "cinematography",
+        "hal",
+        "space" ;
+    schema:name "2001: A Space Odyssey" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q103474>,
+        <https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey> ;
+    schema:url <https://www.imdb.com/title/tt0062622/> .
+
+<https://www.imdb.com/title/tt0066921/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q2001> ;
+    schema:name "Clockwork Orange, A (1971)" ;
+    schema:url <https://www.imdb.com/title/tt0066921/> .
+
+<https://www.imdb.com/title/tt0075314/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q41148> ;
+    schema:name "Taxi Driver (1976)" ;
+    schema:url <https://www.imdb.com/title/tt0075314/> .
+
+<https://www.imdb.com/title/tt0078788/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q56094> ;
+    schema:name "Apocalypse Now (1979)" ;
+    schema:url <https://www.imdb.com/title/tt0078788/> .
+
+<https://www.imdb.com/title/tt0083658/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q56005> ;
+    schema:name "Blade Runner (1982)" ;
+    schema:url <https://www.imdb.com/title/tt0083658/> .
+
+<https://www.imdb.com/title/tt0088846/> a schema:Movie ;
+    schema:director <http://www.wikidata.org/entity/Q25078> ;
+    schema:name "Brazil (1985)" ;
+    schema:url <https://www.imdb.com/title/tt0088846/> .
+
+<http://www.wikidata.org/entity/Q2001> a schema:Person ;
+    schema:name "Stanley Kubrick" ;
+    schema:url <http://www.wikidata.org/entity/Q2001> .
+
